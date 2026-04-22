@@ -1,0 +1,12 @@
+url,label
+google.com,safe
+facebook.com,safe
+amazon.com,safe
+github.com,safe
+paypal-login-security.com,phishing
+bank-verification-login.com,phishing
+secure-paypal-update.com,phishing
+apple-account-verification.com,phishing
+login-amazon-security.com,phishing
+update-bank-info.com,phishing
+
